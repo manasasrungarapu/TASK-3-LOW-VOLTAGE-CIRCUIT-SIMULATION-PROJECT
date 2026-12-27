@@ -14,7 +14,4 @@ I tested the script against four cases so it never silently fills in missing dat
 ​T02 – Missing input: A blank load_ohm was rejected with a clear error message instead of being replaced (PASS).
 ​T03 – Negative resistance: resistance_ohm = -100 was flagged as non-physical and rejected (PASS).
 ​T04 – Boundary case: tolerance_pct = 100 was rejected so minimum resistance can't hit 0 Ω and cause division by zero (PASS).
-​Assumptions and Limitations:
-The circuit is modeled as an ideal DC steady-state series resistive circuit.
-​Real-world effects like temperature drift, power supply ripple, wire inductance/capacitance, and non-linear loads are not included.
-​Since practice-data-synthetic.csv is synthetic, re-run the script with the actual practice-data.csv to get results for the original dataset.
+​
