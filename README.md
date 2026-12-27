@@ -1,5 +1,6 @@
 TASK-3-SIMULATED-TOLERANCE
 SWYNEX-INTERNSHIP-LOW VOLAGE CIRCUIT SIMULATION 
+
 In Task 3, I simulated how resistor tolerances affect a low-voltage DC circuit. I took five inputs—case ID, voltage, series resistance, load resistance, and tolerance percentage—and compared the nominal case with the minimum and maximum tolerance cases.
 For each circuit, I calculated current, load voltage, power dissipation, total power, and efficiency using Python. I also checked all four corner combinations of minimum and maximum resistance to find the worst-case load voltage and power.
 One neat thing I noticed is that even with a symmetric ±2% tolerance, the power change isn't symmetric—it goes up by 2.04% when resistance drops, and down by 1.96% when resistance increases.
