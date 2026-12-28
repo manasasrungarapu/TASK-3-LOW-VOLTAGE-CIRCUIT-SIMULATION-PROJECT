@@ -1,5 +1,5 @@
 TASK-3-SIMULATED-TOLERANCE
-SWYNEX-INTERNSHIP-LOW VOLAGE CIRCUIT SIMULATION 
+SWYNEX-INTERNSHIP-LOW VOLAGE CIRCUIT SIMULATION( ID : SWX-2026-007617 )
 
 In Task 3, I simulated how resistor tolerances affect a low-voltage DC circuit. I took five inputs—case ID, voltage, series resistance, load resistance, and tolerance percentage—and compared the nominal case with the minimum and maximum tolerance cases.
 For each circuit, I calculated current, load voltage, power dissipation, total power, and efficiency using Python. I also checked all four corner combinations of minimum and maximum resistance to find the worst-case load voltage and power.
