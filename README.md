@@ -18,7 +18,10 @@ I also tested the script against four cases so it never silently fills in missin
 
 Tools & Technologies : 
 
-.Python – Circuit calculations and tolerance analysis.
-.VS Code – Python development and execution.
-.CSV – Input data and result storage.
-.GitHub – Project documentation and version control.
+i.Python – Circuit calculations and tolerance analysis
+
+ii.VS Code – Python development and execution
+
+iii.CSV – Input data and result storage
+
+iv.GitHub – Project documentation and version control
