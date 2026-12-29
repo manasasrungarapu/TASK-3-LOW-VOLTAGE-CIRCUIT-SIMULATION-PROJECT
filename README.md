@@ -2,4 +2,4 @@ SWYNEX TECHNOLOGY INTERN (ID-SWX-2026-007617)
 
 The main objective of this task was to understand how resistor tolerance affects the performance of a low-voltage DC series circuit.First, I used 24 synthetic practice records containing voltage, series resistance, load resistance and tolerance values.Next, I developed a Python program to calculate the total resistance, current, load voltage and power.I also analysed different resistance conditions, including nominal values, minimum tolerance, maximum tolerance and independent resistor combinations.After running the program, I generated a CSV output containing the calculated results.By comparing these results, I understood how changes in resistor values can affect circuit current, voltage and power. Finally, I learned how to use Python for circuit calculations, tolerance analysis and result generation.This task improved my programming knowledge and understanding of electrical circuit analysis.
 
-Tools : Python, CSV, VS Code
+Tools used : Python, CSV, VS Code
