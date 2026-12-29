@@ -8,8 +8,11 @@ Finally, I added input validation with four test cases—normal input, missing d
 I also tested the script against four cases so it never silently fills in missing data or crashes on bad inputs : 
 
 .​T01 – Normal input: CASE-0001 matched my hand calculations to 4 decimal places (PASS)
+
 .​T02 – Missing input: A blank load_ohm was rejected with a clear error message instead of being replaced (PASS)
+
 .​T03 – Negative resistance: resistance_ohm = -100 was flagged as non-physical and rejected (PASS)
+
 .​T04 – Boundary case: tolerance_pct = 100 was rejected so minimum resistance can't hit 0 Ω and cause division by zero (PASS)
 ​
 
